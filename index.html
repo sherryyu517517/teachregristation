@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>奇美醫院教學共識營報名</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 設定字體為 Inter (常用現代字體) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', 'Microsoft JhengHei', '微軟正黑體', sans-serif;
+            /* 背景維持深紫漸變，作為主要色調 */
+            background: linear-gradient(135deg, #4A148C 0%, #880E4F 100%);
+        }
+        .card {
+            background-color: #F3E5F5; /* 淺薰衣草色/淡粉色作為卡片背景, 提供強烈對比 */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* 提升層次感的陰影 */
+        }
+        .accent-bg {
+            background-color: #D81B60; /* 鮮豔的粉色作為點綴和按鈕，增加活潑感 */
+        }
+        .form-input {
+            border: 2px solid #D81B60;
+            transition: all 0.3s ease;
+        }
+        .form-input:focus {
+            box-shadow: 0 0 0 3px rgba(216, 27, 96, 0.5);
+            border-color: #880E4F;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8 flex flex-col items-center">
+
+    <!-- 主容器 -->
+    <div class="w-full max-w-4xl mx-auto">
+        
+        <!-- 標題區塊：保持白色文字，與深色背景對比 -->
+        <header class="text-center mb-10 p-6 rounded-xl text-white">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-2 tracking-tight">奇美月—教學共識營</h1>
+            <p class="text-xl sm:text-2xl font-semibold text-pink-300">Teaching Consensus Camp Registration</p>
+        </header>
+
+        <!-- 內容卡片：改為淺色背景，文字改為深紫色 -->
+        <main class="card rounded-2xl p-6 sm:p-10 text-purple-900 space-y-8">
+            
+            <!-- 活動資訊 -->
+            <section class="border-b border-pink-400 pb-6">
+                <h2 class="text-3xl font-bold mb-4 flex items-center text-pink-700">
+                    <svg class="w-7 h-7 mr-3 text-pink-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path></svg>
+                    活動資訊
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
+                    <!-- 背景改用淺紫色 E1BEE7，文字用深色 -->
+                    <p class="bg-purple-100 p-3 rounded-lg"><span class="font-bold text-pink-600">主辦單位：</span>奇美醫院教學部</p>
+                    <p class="bg-purple-100 p-3 rounded-lg"><span class="font-bold text-pink-600">日&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;期：</span>2025 年 11 月 23 日 (日)</p>
+                    <p class="bg-purple-100 p-3 rounded-lg"><span class="font-bold text-pink-600">時&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;間：</span>14:00 - 17:00 (共 3 小時)</p>
+                    <p class="bg-purple-100 p-3 rounded-lg"><span class="font-bold text-pink-600">地&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;點：</span>奇美博物館豐收廳</p>
+                </div>
+            </section>
+
+            <!-- 活動議程 -->
+            <section class="border-b border-pink-400 pb-6">
+                <h2 class="text-3xl font-bold mb-4 flex items-center text-pink-700">
+                    <svg class="w-7 h-7 mr-3 text-pink-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 110-6 3 3 0 010 6z"></path></svg>
+                    活動議程
+                </h2>
+                <div class="space-y-3">
+                    <!-- Agenda items: 背景改用淺紫色 E1BEE7，文字用深色 -->
+                    <div class="p-3 bg-purple-100 rounded-lg flex justify-between items-center transition duration-300 hover:bg-purple-200">
+                        <span class="font-bold text-pink-600 w-24">12:45-13:00</span>
+                        <span class="flex-1">報到及入場</span>
+                    </div>
+                    <div class="p-3 bg-purple-100 rounded-lg flex justify-between items-center transition duration-300 hover:bg-purple-200">
+                        <span class="font-bold text-pink-600 w-24">13:00-13:10</span>
+                        <span class="flex-1">長官致詞</span>
+                    </div>
+                    <div class="p-3 bg-purple-100 rounded-lg flex justify-between items-center transition duration-300 hover:bg-purple-200">
+                        <span class="font-bold text-pink-600 w-24">13:10-13:25</span>
+                        <span class="flex-1">醫學教育前瞻與未來</span>
+                    </div>
+                    <div class="p-3 bg-purple-100 rounded-lg flex justify-between items-center transition duration-300 hover:bg-purple-200">
+                        <span class="font-bold text-pink-600 w-24">13:25-14:20</span>
+                        <span class="flex-1">教學型主治醫師未來教學計畫報告</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 報名表單 -->
+            <section>
+                <h2 class="text-3xl font-bold mb-6 flex items-center text-pink-700">
+                    <svg class="w-7 h-7 mr-3 text-pink-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10a1 1 0 011-1h2a1 1 0 110 2H8a1 1 0 01-1-1z"></path><path fill-rule="evenodd" d="M9 2a1 1 0 00-1 1H3v2h14V3h-5a1 1 0 00-1-1H9zM3 7h14v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" clip-rule="evenodd"></path></svg>
+                    基本資料與報名
+                </h2>
+
+                <form id="registrationForm" class="space-y-6">
+                    
+                    <!-- 姓名 -->
+                    <div>
+                        <label for="name" class="block text-lg font-medium mb-2">姓名</label>
+                        <input type="text" id="name" name="name" required
+                               class="form-input w-full p-3 rounded-xl text-gray-900 bg-white placeholder-gray-500">
+                    </div>
+
+                    <!-- 電子郵件 (Email) -->
+                    <div>
+                        <label for="email" class="block text-lg font-medium mb-2">電子郵件 (Email)</label>
+                        <input type="email" id="email" name="email" required
+                               class="form-input w-full p-3 rounded-xl text-gray-900 bg-white placeholder-gray-500">
+                    </div>
+
+                    <!-- 單位 -->
+                    <div>
+                        <label for="unit" class="block text-lg font-medium mb-2">單位</label>
+                        <input type="text" id="unit" name="unit" required
+                               class="form-input w-full p-3 rounded-xl text-gray-900 bg-white placeholder-gray-500">
+                    </div>
+
+                    <!-- 職稱 (必填) -->
+                    <div>
+                        <label for="title" class="block text-lg font-medium mb-2">職稱 <span class="text-pink-600">(必填)</span></label>
+                        <select id="title" name="title" required
+                                class="form-input w-full p-3 rounded-xl text-gray-900 bg-white appearance-none cursor-pointer">
+                            <option value="" disabled selected>請選擇您的職稱</option>
+                            <option value="醫師">醫師</option>
+                            <option value="護理師">護理師</option>
+                            <option value="醫事人員">醫事人員</option>
+                            <option value="行政人員">行政人員</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+
+                    <!-- 報名按鈕：保持鮮豔的粉色強調 -->
+                    <button type="submit"
+                            class="w-full accent-bg text-white text-xl font-bold p-4 rounded-xl transition duration-300 transform hover:scale-[1.02] hover:bg-pink-700 focus:outline-none focus:ring-4 focus:ring-pink-300 focus:ring-opacity-50">
+                        立即報名
+                    </button>
+                    
+                </form>
+            </section>
+
+            <!-- 附註 -->
+            <footer class="pt-6 border-t border-pink-400 mt-8 text-sm text-purple-700 text-center">
+                <p>本報名資料僅供本次研討會聯繫與餐點統計使用。</p>
+                <div id="statusMessage" class="mt-3 text-lg font-semibold text-center hidden"></div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- JavaScript for Form Handling (Apps Script Connection) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('registrationForm');
+            const statusMessage = document.getElementById('statusMessage');
+            
+            // *** 已更新連線網址為您提供的最新部署網址 ***
+            const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzAaUowI5Q9T57OOYL7ftd3RkSq50uh2t9mtmsEw7jsndQ026PSL7DfBEFLisWj_7x2Xw/exec';
+            // ---------------------------------------------
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                statusMessage.classList.add('hidden');
+                
+                // 獲取表單數據
+                const formData = new FormData(form);
+                const data = {
+                    name: formData.get('name'),
+                    email: formData.get('email'),
+                    unit: formData.get('unit'),
+                    title: formData.get('title')
+                };
+
+                // 顯示處理中的訊息
+                statusMessage.textContent = '報名資料提交中，請稍候...';
+                statusMessage.classList.remove('hidden', 'text-red-600', 'text-green-600');
+                statusMessage.classList.add('text-yellow-600');
+
+                try {
+                    // 使用 fetch 提交資料到 Google Apps Script
+                    const response = await fetch(SCRIPT_URL, {
+                        method: 'POST',
+                        // mode: 'no-cors' 是關鍵，允許跨域提交到 Apps Script
+                        mode: 'no-cors', 
+                        headers: {
+                            // 必須使用這種 Content-Type 讓 Apps Script 的 e.parameter 能正確解析資料
+                            'Content-Type': 'application/x-www-form-urlencoded',
+                        },
+                        // 將 JavaScript 物件轉換為 URL 查詢參數格式
+                        body: new URLSearchParams(data).toString()
+                    });
+
+                    // 由於使用 mode: 'no-cors'，我們依賴 HTTP 請求成功發出即視為成功。
+                    console.log('Apps Script 請求已送出:', response);
+
+                    // 報名成功
+                    statusMessage.textContent = `✅ 感謝 ${data.name}！您的報名已成功送出！`;
+                    statusMessage.classList.remove('text-yellow-600', 'text-red-600');
+                    statusMessage.classList.add('text-green-600');
+                    form.reset(); // 清空表單
+                    
+                } catch (error) {
+                    // 報名失敗 (通常是網路或 Apps Script 網址錯誤)
+                    console.error('報名失敗:', error);
+                    statusMessage.textContent = '❌ 報名失敗，請檢查您的網路連線是否正常。';
+                    statusMessage.classList.remove('text-yellow-600', 'text-green-600');
+                    statusMessage.classList.add('text-red-600');
+                }
+                statusMessage.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
